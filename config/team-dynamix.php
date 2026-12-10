@@ -15,9 +15,9 @@ return [
 
     'apps' => [
         // The name for an AppClass = TDTickets app where tickets should be managed.
-        'ticketing' => config('TDX_TICKET_APP_NAME'),
+        'ticketing' => env('TDX_TICKET_APP_NAME'),
 
         // The name for an AppClass = TDClient app where services should be managed.
-        'client' => config('TDX_CLIENT_APP_NAME'),
+        'client' => env('TDX_CLIENT_APP_NAME'),
     ],
 ];
