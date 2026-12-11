@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v0.6.1] - 2026-12-11
+
+### Changed
+
+- In the config file, the `apps.*` options were not loading the expected env variables. This has been corrected.
+
 ## [v0.6.0] - 2026-03-12
 ### Changed
 - The signature of the `Northwestern\Sysdev\TeamDynamix\Api\Client\General\Auth::login()` method has changed. Both arguments were implicit null defaults, but are now `?string`s.
